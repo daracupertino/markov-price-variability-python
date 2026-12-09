@@ -1,0 +1,21 @@
+
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "Price Variability Analysis Using Markov Processes in Python"
+type: software
+authors:
+  - family-names: "Cupertino"
+    given-names: "Dara Elice Cunha Marques"
+    affiliation: "Federal University of Juiz de Fora (UFJF), Brazil"
+date-released: 2026-12-09
+repository-code: "https://github.com/daracupertino/markov-price-variability-python"
+abstract: "Python implementation of a model based on Markov processes and maximal coupling for analyzing price variability, estimating transition probabilities between discrete states, and analyzing the evolution of probability distributions."
+keywords:
+  - Markov processes
+  - Markov chains
+  - Maximal coupling
+  - Price variability
+  - Stationary distribution
+  - Stochastic processes
+  - Python
+  - Economics
