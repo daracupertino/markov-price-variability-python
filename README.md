@@ -172,3 +172,13 @@ CUPERTINO, D. E. C. M. **Análise da variabilidade de preços via processos mark
 Repository / Repositório:
 
 https://github.com/daracupertino/markov-price-variability-python
+
+---
+
+## License / Licença
+
+The Python source code is licensed under the MIT License.
+This license does not extend to third-party data obtained from Agrolink.
+
+Os códigos-fonte em Python estão licenciados sob a licença MIT.
+Essa licença não se estende aos dados de terceiros obtidos da Agrolink.
